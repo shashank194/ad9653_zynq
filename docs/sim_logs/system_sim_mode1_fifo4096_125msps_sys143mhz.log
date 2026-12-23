@@ -1,0 +1,67 @@
+Time resolution is 1 ps
+tb_ad9653_axis: BITWISE_MODE=1  fs=125.00 MSPS  sys_clk=7.000 ns  FIFO depth=4096  IDELAY tap=5
+PHASE T1 starts at 0.000 us
+Info: [XPM_MEMORY 20-1] MEMORY_PRIMITIVE (0) instructs Vivado Synthesis to choose the memory primitive type. Depending on their values, other XPM_MEMORY parameters may preclude the choice of certain memory primitive types. Review XPM_MEMORY documentation and parameter values to understand any limitations, or set MEMORY_PRIMITIVE to a different value. \tb_ad9653_axis(BITWISE_MODE=1,SYS_CLK_NS=7.0,FIFO_DEPTH=4096) .dut.u_axis_fifo.inst.\gen_fifo.xpm_fifo_axis_inst .xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc
+Time: 1 ps  Iteration: 0  Process: /tb_ad9653_axis(BITWISE_MODE=1,SYS_CLK_NS=7.0,FIFO_DEPTH=4096)/dut/u_axis_fifo/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/Initial304_852  Scope: \tb_ad9653_axis(BITWISE_MODE=1,SYS_CLK_NS=7.0,FIFO_DEPTH=4096) .dut.u_axis_fifo.inst.\gen_fifo.xpm_fifo_axis_inst .xpm_fifo_base_inst.\gen_sdpram.xpm_memory_base_inst .config_drc  File: E:/Vivado/2023.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv Line: 508
+EVENT first_bitslip 852.500 ns
+EVENT aligned 1308.500 ns
+T1  DCO 2.000 ns, FCO 8.000 ns, 4 DCO cycles per frame, FCO->DCO 0.500 ns, adc_clk 8.000 ns
+    FIFO s_axis_tready high 33 adc_clk cycles after the adc reset was released
+PHASE T2 starts at 1.669 us
+T2  aligned: fco_word=f0 after 5 BITSLIP pulses; 300 lane-word sets checked, 0 wrong
+PHASE T3 starts at 4.077 us
+EVENT first_master_beat 4132.500 ns
+      beat 0: sample 504  A=01f8 B=fe00 C=aaaa D=ae8b  tlast=0 tuser=00
+      beat 1: sample 505  A=01f9 B=fe40 C=5555 D=b6ec  tlast=0 tuser=00
+      beat 2: sample 506  A=01fa B=fe80 C=aaaa D=c000  tlast=0 tuser=00
+      beat 3: sample 507  A=01fb B=fec0 C=5555 D=c9b3  tlast=0 tuser=00
+      beat 4: sample 508  A=01fc B=ff00 C=aaaa D=d3eb  tlast=0 tuser=00
+      beat 5: sample 509  A=01fd B=ff40 C=5555 D=de90  tlast=0 tuser=00
+T3  2000 beats, 125 packets of 16, first sample index 504, overflow_cnt=0
+PHASE T4 starts at 20.192 us
+T4  random and burst backpressure: 3380 stalled cycles, peak FIFO level 564, overflow_cnt=0
+PHASE T5 starts at 230.121 us
+EVENT first_drop 260932.500 ns
+EVENT tuser_beat 292029.500 ns tuser=01
+T5  sink stalled: 308 samples missing in the stream, overflow_cnt=308, 1 beats flagged tuser[0], peak FIFO level 4097
+PHASE T6 starts at 313.288 us
+T6  enable low: last beat had tlast; 38352 beats written to the FIFO, 38352 read
+    packet_len=100: 1100 beats in 11 packets
+    packet_len=1  : tlast on every beat (62 packets)
+    packet_len=0  : 200 beats, no tlast
+PHASE T7 starts at 355.526 us
+EVENT frame_err 357300.500 ns
+EVENT aligned 357924.500 ns
+EVENT tuser_beat 357990.500 ns tuser=10
+T7  ADC frame moved by one bit (1/8): frame_err_cnt=1, 7 BITSLIP pulses, stream resumed
+EVENT frame_err 361244.500 ns
+EVENT tuser_beat 361616.500 ns tuser=10
+T7  ADC frame moved by one bit (2/8): frame_err_cnt=2, 3 BITSLIP pulses, stream resumed
+T7  ADC frame moved by one bit (3/8): frame_err_cnt=3, 7 BITSLIP pulses, stream resumed
+T7  ADC frame moved by one bit (4/8): frame_err_cnt=4, 3 BITSLIP pulses, stream resumed
+T7  ADC frame moved by one bit (5/8): frame_err_cnt=5, 7 BITSLIP pulses, stream resumed
+T7  ADC frame moved by one bit (6/8): frame_err_cnt=6, 3 BITSLIP pulses, stream resumed
+T7  ADC frame moved by one bit (7/8): frame_err_cnt=7, 7 BITSLIP pulses, stream resumed
+T7  ADC frame moved by one bit (8/8): frame_err_cnt=8, 3 BITSLIP pulses, stream resumed
+PHASE T8 starts at 387.510 us
+T8  ADC outputs stopped for 0.6 us: dco_lost raised, receiver re-aligned, frame_err_cnt=9, stream resumed clean
+PHASE T9 starts at 397.065 us
+EVENT reset 399164.500 ns
+T9  reset while stalled: aligned and tvalid dropped, counters cleared, re-aligned with 5 BITSLIP pulses, stream clean
+
+CHECK 01 PASS  DCO / FCO relationship
+CHECK 02 PASS  LVDS deserialisation
+CHECK 03 PASS  frame alignment
+CHECK 04 PASS  BITSLIP operation
+CHECK 05 PASS  D0/D1 lane merge
+CHECK 06 PASS  16-bit channel reconstruction
+CHECK 07 PASS  64-bit AXI4-Stream output
+CHECK 08 PASS  tvalid/tready handshake
+CHECK 09 PASS  packets and tlast
+CHECK 10 PASS  FIFO clock-domain crossing
+CHECK 11 PASS  overflow detection
+CHECK 12 PASS  reset and recovery
+TOTALS   46263 beats checked, 2878 packets, 46534 beats through the FIFO scoreboard
+RESULT tb_ad9653_axis (BITWISE_MODE=1, FIFO 4096, 125.00 MSPS): PASS
+$finish called at time : 419730500 ps : File "D:/shashank_vector_space/ad9653_zynq/sim/tb_ad9653_axis.v" Line 769
+INFO: xsimkernel Simulation Memory Usage: 27180 KB (Peak: 27180 KB), Simulation CPU Usage: 35562 ms

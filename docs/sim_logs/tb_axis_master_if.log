@@ -1,0 +1,15 @@
+  **** SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+  **** IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+  **** SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+  1 reset: tvalid low, no stream before enable
+  2 tready=1: 399 beats, 24 packets of 16, 0 dropped
+  3 skid: first 1-cycle stall absorbed, second drops 1 sample (count=1)
+  4 random tready: 1631 samples dropped, counter = 1631, 986 flagged beats
+  5 enable low: packet completed with tlast, then idle
+  6 packet_len = 5: 20 packets
+  7 packet_len = 0: 100 beats, no tlast
+  8 frame error: next beat carries tuser[1], packet length kept
+  9 reset while stalled: tvalid and counters cleared, stream restarts clean
+RESULT tb_axis_master_if: PASS

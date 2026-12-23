@@ -1,0 +1,52 @@
+  **** SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+  **** IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+  **** SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+  1 reset released: IDELAYCTRL ready, ISERDES reset released at 661000
+  2 clocks: DCO 2.000 ns (4 fs), FCO 8.000 ns (fs), adc_clk 8.000 ns, FCO->DCO 0.500 ns
+  3 aligned after 5 BITSLIP pulses, fco_word = f0, 200 words match the model
+  4 frame shifted by one bit (1 of 8): 7 BITSLIP pulses, data correct
+  4 frame shifted by one bit (2 of 8): 3 BITSLIP pulses, data correct
+  4 frame shifted by one bit (3 of 8): 7 BITSLIP pulses, data correct
+  4 frame shifted by one bit (4 of 8): 3 BITSLIP pulses, data correct
+  4 frame shifted by one bit (5 of 8): 7 BITSLIP pulses, data correct
+  4 frame shifted by one bit (6 of 8): 3 BITSLIP pulses, data correct
+  4 frame shifted by one bit (7 of 8): 7 BITSLIP pulses, data correct
+  4 frame shifted by one bit (8 of 8): 3 BITSLIP pulses, data correct
+  5 IDELAY taps loaded and read back on 9 lanes
+      tap  0 : pass
+      tap  1 : pass
+      tap  2 : pass
+      tap  3 : pass
+      tap  4 : pass
+      tap  5 : pass
+      tap  6 : pass
+      tap  7 : pass
+      tap  8 : pass
+      tap  9 : pass
+      tap 10 : pass
+      tap 11 : pass
+      tap 12 : FAIL (outside the eye for this frame position)
+      tap 13 : FAIL (outside the eye for this frame position)
+      tap 14 : FAIL (outside the eye for this frame position)
+      tap 15 : FAIL (outside the eye for this frame position)
+      tap 16 : FAIL (outside the eye for this frame position)
+      tap 17 : FAIL (outside the eye for this frame position)
+      tap 18 : FAIL (outside the eye for this frame position)
+      tap 19 : FAIL (outside the eye for this frame position)
+      tap 20 : FAIL (outside the eye for this frame position)
+      tap 21 : FAIL (outside the eye for this frame position)
+      tap 22 : FAIL (outside the eye for this frame position)
+      tap 23 : FAIL (outside the eye for this frame position)
+      tap 24 : FAIL (outside the eye for this frame position)
+      tap 25 : FAIL (outside the eye for this frame position)
+      tap 26 : FAIL (outside the eye for this frame position)
+      tap 27 : FAIL (outside the eye for this frame position)
+      tap 28 : FAIL (outside the eye for this frame position)
+      tap 29 : FAIL (outside the eye for this frame position)
+      tap 30 : FAIL (outside the eye for this frame position)
+      tap 31 : FAIL (outside the eye for this frame position)
+  6 IDELAY sweep: 12 of 32 taps capture correctly without re-slipping
+  7 DCO stop/restart: dco_lost and rx_rst asserted, released after restart, data correct after 5 BITSLIP pulses
+RESULT tb_ad9653_lvds_rx (BITWISE_MODE=1): PASS

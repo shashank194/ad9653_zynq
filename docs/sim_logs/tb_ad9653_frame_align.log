@@ -1,0 +1,16 @@
+  **** SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+  **** IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+  **** SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+  start offset 0 : locked after 0 BITSLIP pulses
+  start offset 1 : locked after 1 BITSLIP pulses
+  start offset 2 : locked after 2 BITSLIP pulses
+  start offset 3 : locked after 3 BITSLIP pulses
+  start offset 4 : locked after 4 BITSLIP pulses
+  start offset 5 : locked after 5 BITSLIP pulses
+  start offset 6 : locked after 6 BITSLIP pulses
+  start offset 7 : locked after 7 BITSLIP pulses
+  transient FCO error : frame_err pulse, re-locked without BITSLIP
+  lost alignment      : frame_err pulse, re-locked after 3 BITSLIP pulses
+RESULT tb_ad9653_frame_align: PASS

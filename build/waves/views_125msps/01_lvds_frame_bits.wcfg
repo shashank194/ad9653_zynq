@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="D:/shashank_vector_space/ad9653_zynq/build/waves/tb_ad9653_axis_125msps.wdb" id="1">
+         <top_modules>
+            <top_module name="\tb_ad9653_axis(FIFO_DEPTH=4096) " />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="3,001.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="3,003.836 ns"></ZoomEndTime>
+      <Cursor1Time time="3,001.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="235"></NameColumnWidth>
+      <ValueColumnWidth column_width="150"></ValueColumnWidth>
+   </column_width_setting>
+      <WVObjectSize size="14" />
+   <wvobject type="divider" fp_name="divider900">
+      <obj_property name="label">AD9653 pins, channel A lanes (bytewise: D1 = D15..D8, D0 = D7..D0, MSB first)</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/\tb_ad9653_axis(FIFO_DEPTH=4096) /dco_p" type="logic">
+      <obj_property name="ElementShortName">dco_p</obj_property>
+      <obj_property name="ObjectShortName">dco_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/\tb_ad9653_axis(FIFO_DEPTH=4096) /fco_p" type="logic">
+      <obj_property name="ElementShortName">fco_p</obj_property>
+      <obj_property name="ObjectShortName">fco_p</obj_property>
+   </wvobject>
+   <wvobject fp_name="/\tb_ad9653_axis(FIFO_DEPTH=4096) /d1_p[0]" type="logic">
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/\tb_ad9653_axis(FIFO_DEPTH=4096) /d0_p[0]" type="logic">
+      <obj_property name="ElementShortName">[0]</obj_property>
+      <obj_property name="ObjectShortName">[0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/\tb_ad9653_axis(FIFO_DEPTH=4096) /adc/sample_bus" type="array">
+      <obj_property name="ElementShortName">sample_bus[63:0]</obj_property>
+      <obj_property name="ObjectShortName">sample_bus[63:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider901">
+      <obj_property name="label">ISERDES 1:8 DDR outputs {D,C,B,A} on adc_clk = DCO/4</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/\tb_ad9653_axis(FIFO_DEPTH=4096) /adc_clk" type="logic">
+      <obj_property name="ElementShortName">adc_clk</obj_property>
+      <obj_property name="ObjectShortName">adc_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/\tb_ad9653_axis(FIFO_DEPTH=4096) /dut/u_master/u_lvds_rx/fco_word" type="array">
+      <obj_property name="ElementShortName">fco_word[7:0]</obj_property>
+      <obj_property name="ObjectShortName">fco_word[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/\tb_ad9653_axis(FIFO_DEPTH=4096) /dut/u_master/u_lvds_rx/d1_word" type="array">
+      <obj_property name="ElementShortName">d1_word[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d1_word[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/\tb_ad9653_axis(FIFO_DEPTH=4096) /dut/u_master/u_lvds_rx/d0_word" type="array">
+      <obj_property name="ElementShortName">d0_word[31:0]</obj_property>
+      <obj_property name="ObjectShortName">d0_word[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject type="divider" fp_name="divider902">
+      <obj_property name="label">Reassembled samples {D,C,B,A}</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/\tb_ad9653_axis(FIFO_DEPTH=4096) /dut/u_master/sample_valid" type="logic">
+      <obj_property name="ElementShortName">sample_valid</obj_property>
+      <obj_property name="ObjectShortName">sample_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/\tb_ad9653_axis(FIFO_DEPTH=4096) /dut/u_master/samples" type="array">
+      <obj_property name="ElementShortName">samples[63:0]</obj_property>
+      <obj_property name="ObjectShortName">samples[63:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+</wave_config>

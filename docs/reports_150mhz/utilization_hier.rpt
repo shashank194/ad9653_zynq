@@ -1,0 +1,66 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.1 (win64) Build 3865809 Sun May  7 15:05:29 MDT 2023
+| Date         : Sun Dec 20 10:57:08 2026
+| Host         : NST-SHASHANK running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file D:/shashank_vector_space/ad9653_zynq/docs/reports/utilization_hier.rpt
+| Design       : system_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Physopt postRoute
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------+---------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|       Instance       |                          Module                         | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------------+---------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| system_wrapper       |                                                   (top) |       2883 |       2618 |     114 |  151 | 4888 |     13 |      3 |          0 |
+|   (system_wrapper)   |                                                   (top) |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|   system_i           |                                                  system |       2883 |       2618 |     114 |  151 | 4888 |     13 |      3 |          0 |
+|     (system_i)       |                                                  system |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     adc_fifo         |                                       system_adc_fifo_0 |         78 |         78 |       0 |    0 |  210 |      8 |      1 |          0 |
+|       inst           |            system_adc_fifo_0_axis_data_fifo_v2_0_10_top |         78 |         78 |       0 |    0 |  210 |      8 |      1 |          0 |
+|     adc_if           |                                         system_adc_if_0 |        176 |        176 |       0 |    0 |  426 |      0 |      0 |          0 |
+|       (adc_if)       |                                         system_adc_if_0 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       inst           |                      system_adc_if_0_ad9653_axis_master |        176 |        176 |       0 |    0 |  426 |      0 |      0 |          0 |
+|     adc_status       |                                     system_adc_status_0 |          9 |          9 |       0 |    0 |  138 |      0 |      0 |          0 |
+|       inst           |                  system_adc_status_0_ad9653_status_sync |          9 |          9 |       0 |    0 |  138 |      0 |      0 |          0 |
+|     axi_dma_0        |                                      system_axi_dma_0_0 |       1233 |       1146 |      10 |   77 | 2143 |      5 |      2 |          0 |
+|       (axi_dma_0)    |                                      system_axi_dma_0_0 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       U0             |                              system_axi_dma_0_0_axi_dma |       1233 |       1146 |      10 |   77 | 2143 |      5 |      2 |          0 |
+|     axi_hp_sc        |                                      system_axi_hp_sc_0 |        541 |        426 |     104 |   11 |  450 |      0 |      0 |          0 |
+|       (axi_hp_sc)    |                                      system_axi_hp_sc_0 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       inst           |                              system_axi_hp_sc_0_bd_ef70 |        541 |        426 |     104 |   11 |  450 |      0 |      0 |          0 |
+|     axi_lite_ic      |                                    system_axi_lite_ic_0 |        564 |        503 |       0 |   61 |  658 |      0 |      0 |          0 |
+|       s00_couplers   |                                s00_couplers_imp_17BE544 |        404 |        343 |       0 |   61 |  534 |      0 |      0 |          0 |
+|       xbar           |                                           system_xbar_0 |        160 |        160 |       0 |    0 |  124 |      0 |      0 |          0 |
+|     gpio_ctrl        |                                      system_gpio_ctrl_0 |         79 |         79 |       0 |    0 |  186 |      0 |      0 |          0 |
+|       U0             |                             system_gpio_ctrl_0_axi_gpio |         79 |         79 |       0 |    0 |  186 |      0 |      0 |          0 |
+|     gpio_spi         |                                       system_gpio_spi_0 |         46 |         46 |       0 |    0 |   65 |      0 |      0 |          0 |
+|       U0             |                              system_gpio_spi_0_axi_gpio |         46 |         46 |       0 |    0 |   65 |      0 |      0 |          0 |
+|     gpio_status      |                                    system_gpio_status_0 |        127 |        127 |       0 |    0 |  542 |      0 |      0 |          0 |
+|       U0             |                           system_gpio_status_0_axi_gpio |        127 |        127 |       0 |    0 |  542 |      0 |      0 |          0 |
+|     ps7              |                                            system_ps7_0 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       inst           | system_ps7_0_processing_system7_v5_5_processing_system7 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     rst_100          |                                        system_rst_100_0 |         18 |         17 |       0 |    1 |   37 |      0 |      0 |          0 |
+|       U0             |                         system_rst_100_0_proc_sys_reset |         18 |         17 |       0 |    1 |   37 |      0 |      0 |          0 |
+|     rst_150          |                                        system_rst_150_0 |         15 |         14 |       0 |    1 |   33 |      0 |      0 |          0 |
+|       U0             |                         system_rst_150_0_proc_sys_reset |         15 |         14 |       0 |    1 |   33 |      0 |      0 |          0 |
+|     slice_dly_ld     |                                   system_slice_dly_ld_0 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     slice_dly_tap    |                                  system_slice_dly_tap_0 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     slice_enable     |                                   system_slice_enable_0 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     slice_packet_len |                               system_slice_packet_len_0 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     slice_reset      |                                    system_slice_reset_0 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
+|     status_concat    |                                  system_status_concat_0 |          0 |          0 |       0 |    0 |    0 |      0 |      0 |          0 |
++----------------------+---------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

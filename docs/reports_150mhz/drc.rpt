@@ -1,0 +1,41 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.1 (win64) Build 3865809 Sun May  7 15:05:29 MDT 2023
+| Date         : Sun Dec 20 10:57:16 2026
+| Host         : NST-SHASHANK running 64-bit major release  (build 9200)
+| Command      : report_drc -file D:/shashank_vector_space/ad9653_zynq/docs/reports/drc.rpt
+| Design       : system_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: impl_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max violations: <unlimited>
+             Violations found: 1
++-------------+----------+---------------------------------+------------+
+| Rule        | Severity | Description                     | Violations |
++-------------+----------+---------------------------------+------------+
+| PLBUFGOPT-1 | Warning  | Non-Optimal connections to BUFG | 1          |
++-------------+----------+---------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+PLBUFGOPT-1#1 Warning
+Non-Optimal connections to BUFG  
+A non-muxed BUFG system_i/ps7/inst/buffer_fclk_clk_1.FCLK_CLK_1_BUFG is driven by another global buffer system_i/ps7/inst/buffer_fclk_clk_1.FCLK_CLK_1_BUFG_replica. Remove non-muxed BUFG if it is not desired
+Related violations: <none>
+
+

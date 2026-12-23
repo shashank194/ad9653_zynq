@@ -1,0 +1,6 @@
+STRATEGY Performance_ExplorePostRoutePhysOpt
+WNS  -0.060325
+TNS  -0.091952
+WHS  -1.663864
+THS  -14.547406
+TPWS 0.000000

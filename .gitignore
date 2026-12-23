@@ -1,0 +1,40 @@
+# Vivado: Tcl regenerates both projects for each release.
+/vivado/
+/.Xil/
+/xsim.dir/
+/ip_user_files/
+*.cache/
+*.runs/
+*.gen/
+*.sim/
+*.ip_user_files/
+*.hw/
+*.xpr
+*.jou
+*.wdb
+*.dcp
+*.bit
+*.ltx
+*.xsa
+*.str
+*.pb
+*.backup.*
+*.log
+
+# Preserve curated wave views and historical test logs.
+/build/*
+!/build/waves/
+!/build/waves/**
+!/docs/sim_logs/*.log
+
+# Local settings and license files
+*.lic
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
